@@ -49,7 +49,7 @@ The majority-class baseline accuracy is 0.610, so the gain over guessing is smal
 
 ## How to run
 ```bash
-git clone https://github.com/<your-username>/water-potability-prediction.git
+git clone https://github.com/bithalpadhiary514-rgb/water-potability-prediction.git
 cd water-potability-prediction
 pip install -r requirements.txt
 jupyter notebook Water_Quality_Prediction.ipynb     # or: jupyter lab
@@ -60,4 +60,4 @@ python predict.py --ph 7.1 --hardness 190 --solids 18500 --chloramines 7.2 \
 Models were trained with scikit-learn 1.9.1; use a similar version to load the `.joblib` files.
 
 ## Author
-[Your Name] · [Your College] · AICTE Student ID: [Your ID]
+Bithal Padhiary · Kalinga Institute of Industrial Technology · AICTE Student ID: STU6d5e871693017179147509 · bithalpadhiary514@gmail.com
